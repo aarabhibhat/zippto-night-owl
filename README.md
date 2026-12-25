@@ -1,9 +1,13 @@
 # 🌙 Zippto Night Owl
 ### Late-Night Orders: Are They Making or Losing Money?
 
+[Click here to explore the Zippto Night Owl Dashboard](https://zippto-night-owl-2sc6fxpi5ewxdbhjbrarpt.streamlit.app/)
+
 ## Project Overview
 
 Zippto Night Owl is a data analytics project that investigates the profitability of late-night grocery delivery operations between 12 AM and 4 AM.
+
+The analysis focuses on the period from 28 September 2026 to 22 November 2026, with night orders defined as orders placed between 12 AM and 4 AM IST.
 
 The project analyzes order data across four cities to understand night-time business performance, customer behaviour, delivery efficiency, refunds and the impact of a free-delivery experiment.
 
@@ -31,6 +35,7 @@ This project uses data analysis and an interactive dashboard to identify whether
 - Night repeat customer rate: **85.72%**.
 - Night refund rate: **2.72%**, compared with 1.81% during the day.
 - Free delivery experiment showed a **14.85% increase** in night orders per assigned user compared with control.
+- The free-delivery experiment showed increased night-order frequency, but this does not establish an improvement in profitability.
 
 ## City-wise Night Contribution Margin
 
